@@ -1,167 +1,119 @@
-<!-- ================= HEADER ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Fauzi%20Ihsan%20Anshori&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20Surakarta,%20Indonesia&descSize=16&descAlignY=58" width="100%" />
+<!-- Profil GitHub Fauzy Ihsan · tema "dev OS" · aset dibuat oleh build.mjs, statistik diperbarui harian oleh .github/workflows/profile.yml -->
 
-<div align="center">
+<a href="https://fauzyy.my.id"><img src="./assets/hero.svg" width="100%" alt="Fauzy Ihsan — Fullstack Developer from Karanganyar, Indonesia. I build secure, modern web apps that just work." /></a>
 
-<a href="https://github.com/zvsaan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Web+%26+Mobile+Application+Developer;Enterprise+%26+ERP+System+Developer;Mapping+%26+GIS+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
-</a>
-
-<p>
-  <a href="https://fauzyy.my.id"><img src="https://img.shields.io/badge/Portfolio-fauzyy.my.id-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/fauzyihsananshory/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sntrfauzi123@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=zvsaan&label=Views&color=1f6feb&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/zvsaan?label=Followers&color=1f6feb&style=for-the-badge&logo=github" />
+<p align="center">
+  <a href="#about"><img src="./assets/nav-about.svg" height="40" alt="01 about" /></a>
+  <a href="#projects"><img src="./assets/nav-projects.svg" height="40" alt="02 projects" /></a>
+  <a href="#experience"><img src="./assets/nav-experience.svg" height="40" alt="03 experience" /></a>
+  <a href="#stack"><img src="./assets/nav-stack.svg" height="40" alt="04 stack" /></a>
+  <a href="#stats"><img src="./assets/nav-stats.svg" height="40" alt="05 stats" /></a>
+  <a href="#contact"><img src="./assets/nav-contact.svg" height="40" alt="06 contact" /></a>
 </p>
 
-</div>
+<p align="center">
+  <a href="https://fauzyy.my.id"><img src="https://img.shields.io/badge/portfolio-fauzyy.my.id-22d3ee?style=flat-square&labelColor=0f1218" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/fauzyihsananshory/"><img src="https://img.shields.io/badge/linkedin-connect-a78bfa?style=flat-square&logo=linkedin&logoColor=a78bfa&labelColor=0f1218" alt="LinkedIn" /></a>
+  <a href="mailto:sntrfauzi123@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-f472b6?style=flat-square&logo=gmail&logoColor=f472b6&labelColor=0f1218" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=zvsaan&label=profile%20views&color=4ade80&style=flat-square&labelColor=0f1218" alt="Profile views" />
+</p>
 
-<!-- ================= ABOUT ================= -->
-<h2>👨‍💻 About Me</h2>
+<br/>
 
-```ts
-const fauzi = {
-  role:       "Full-Stack Developer",
-  location:   "Surakarta, Indonesia 🇮🇩",
-  building:   ["Enterprise Systems", "Inventory & ERP", "Mapping / GIS", "Mobile Apps"],
-  experience: ["ERP", "Inventory", "Payroll", "Purchasing", "Monitoring", "Geolocation"],
-  exploring:  ["Scalable Architecture", "DevOps", "System Integration"],
-  askMeAbout: ["Next.js", "Laravel", "Flutter", "PostgreSQL", "REST API"],
-  portfolio:  "https://fauzyy.my.id",
-  workspace:  "Most of my work lives in private company repos on GitLab & GitHub",
-  motto:      "Solving real business problems through technology ⚡",
-};
-```
+<a name="about"></a>
+<img src="./assets/h-about.svg" width="100%" alt="01 / about" />
 
-<!-- ================= TECH ================= -->
-<h2>🛠️ Languages & Technologies</h2>
+<img src="./assets/about.svg" width="100%" alt="About Fauzy: Fullstack Developer at PMO UTama since Nov 2026, based in Karanganyar, Central Java. 20+ apps maintained, 3+ years building, 6 roles, 19 featured projects." />
 
-<div align="center">
+<details>
+<summary><b>&nbsp;▸ more about me</b> <sub>(click to expand)</sub></summary>
+<br/>
 
-<b>Frontend</b><br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,bootstrap,threejs&perline=9" />
-<br/><br/>
+- 🎓 D3 Informatics Engineering, **Universitas Sebelas Maret**
+- 🏗️ Most of my work is **business software**: ERP modules, school & public-service systems, procurement, payroll
+- 📡 I also like hardware: **ESP32 / Arduino** IoT dashboards with real-time data and automatic control
+- 🗺️ GIS when the problem lives on a map (PostGIS, geo-polygons, thousands of points)
+- 🦀 Currently learning **Rust**, as a Laravel developer
+- 🤝 Open to **remote & hybrid** work, freelance projects, and collaborations
 
-<b>Backend</b><br/>
-<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,express,go" />
-<br/><br/>
+</details>
 
-<b>Mobile & Database</b><br/>
-<img src="https://skillicons.dev/icons?i=flutter,dart,postgres,mysql,firebase,redis" />
-<br/><br/>
+<br/>
 
-<b>DevOps & Tools</b><br/>
-<img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,nginx,cloudflare,figma,vscode,postman&perline=9" />
+<a name="projects"></a>
+<img src="./assets/h-projects.svg" width="100%" alt="02 / projects" />
 
-</div>
+<p align="center">
+  <a href="https://fauzyy.my.id/projects"><img src="./assets/project-1.svg" width="49%" alt="SMA Saradan: school website and management system (Laravel, MySQL)" /></a>
+  <a href="https://fauzyy.my.id/projects"><img src="./assets/project-2.svg" width="49%" alt="Agritech Mapping: staff monitoring and farmland GIS (Next.js, Prisma, PostgreSQL, Flutter)" /></a>
+</p>
+<p align="center">
+  <a href="https://fauzyy.my.id/projects"><img src="./assets/project-3.svg" width="49%" alt="Qiuparts: heavy equipment import ERP (Laravel, PostgreSQL, Bootstrap)" /></a>
+  <a href="https://fauzyy.my.id/projects"><img src="./assets/project-4.svg" width="49%" alt="CV Payung Asli: inventory and payroll ERP (Laravel, PostgreSQL)" /></a>
+</p>
+<p align="center">
+  <a href="https://fauzyy.my.id/projects"><img src="./assets/project-5.svg" width="98.6%" alt="Thinkfast: real-time 3D room customizer (Laravel, Three.js, WebGL)" /></a>
+</p>
 
-<!-- ================= PROJECTS ================= -->
-<h2>🚀 Featured Projects</h2>
+<details>
+<summary><b>&nbsp;▸ see the other 14 projects</b> <sub>(click to expand)</sub></summary>
+<br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| # | Project | What it does | Built with |
+|:-:|---|---|---|
+| 06 | [**GrowMatic**](https://fauzyy.my.id/projects/growmatic) | IoT mushroom-farm monitoring with automatic pump control | C++ · Arduino · React · Express · MySQL |
+| 07 | [**SiGAP**](https://sigap.tifpsdku.com/) | Street-light complaints & mapping | Next.js · Golang |
+| 08 | [**VR Borobudur**](https://youtu.be/VGVVrbHdvaw) | VR experience of the Lalitavistara story | Unity · C# · Blender · Oculus |
+| 09 | [**QR Attendance**](https://smpabsensi.tifpsdku.com/) | QR attendance for SMP Muhammadiyah 10 Matesih | Laravel · React · MySQL |
+| 10 | [**Digital Sign**](https://github.com/zvsaan/digial-sign_backend) | Web-based digital signature system | Laravel · React · MySQL |
+| 11 | **Hospital Queue** | Hospital queue management | Laravel · MySQL · Tailwind |
+| 12 | [**Mobile Service Queue**](http://antriankeliling.romadhonstudio.com/) | Queue system for a mobile public service | Laravel · MySQL · Bootstrap |
+| 13 | [**Sumbergandu Village**](https://desasumbergandu.tifpsdku.com/) | Village website | Laravel · Tailwind · MySQL |
+| 14 | [**Rentify Exchange**](https://rentify-exchange.vercel.app) | Rental platform | React · CodeIgniter · MySQL · Tailwind |
+| 15 | [**E-Certificate Builder**](https://github.com/zvsaan/E-Sertifikat) | Design & generate certificates | Express · React · MySQL |
+| 16 | [**Art for Fun**](https://github.com/zvsaan/WebArtwork) | Weekly art challenges | React · Tailwind |
+| 17 | **Gym Management** | Members, plans & check-ins | Next.js · PostgreSQL |
+| 18 | **Automotive Workshop ERP** | Service orders, parts & billing | Next.js · PostgreSQL |
+| 19 | **Employee DSS** | Decision support for employee evaluation | Laravel · MySQL |
 
-### 🌾 Staff Monitoring & Agritech Mapping
-Monitor field staff activity, map farmland with **GeoPolygon**, manage monthly targets & demographics, with **offline mode** on Android.
+</details>
 
-<img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+<br/>
 
-</td>
-<td width="50%" valign="top">
+<a name="experience"></a>
+<img src="./assets/h-experience.svg" width="100%" alt="03 / experience" />
 
-### 💡 SIGAP — Street Lighting GIS
-Manage thousands of street-lighting assets, electrical panels, public complaints & asset conditions, with **WhatsApp notifications**.
+<img src="./assets/experience.svg" width="100%" alt="Experience: Fullstack Developer at PMO UTama (now), freelance Web and IoT developer, Software Engineer at 7Smart Indonesia, IoT developer at Kumbung Jamur Alugoro, Fullstack intern at PT Tri Tunggal Madiun Terang, Project Manager intern at eFishery." />
 
-<img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+<br/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<a name="stack"></a>
+<img src="./assets/h-stack.svg" width="100%" alt="04 / stack" />
 
-### ⚙️ QiuParts — Heavy Equipment Spare-Part ERP
-Domestic & international purchasing, PO, vendors, inventory, **landed cost**, sales, receivables and accounting.
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, React, Next.js, Tailwind, Bootstrap, Three.js, Laravel, PHP, Node.js, Express, Golang, CodeIgniter, Prisma, PostgreSQL, MySQL, PostGIS, Redis, Flutter, Dart, ESP32, Arduino, C++, Unity, Blender, Docker, Git, Linux, Nginx, Cloudflare, Figma." />
 
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+<br/>
 
-</td>
-<td width="50%" valign="top">
+<a name="stats"></a>
+<img src="./assets/h-stats.svg" width="100%" alt="05 / stats" />
 
-### 📦 ERP Inventory & Payroll System
-Inventory, purchasing, transactions, attendance, **payroll calculation**, reporting and role-based access control.
+<img src="./assets/stats.svg" width="100%" alt="GitHub contribution heatmap, streaks and top languages" />
 
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white" />
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 🏠 Interactive 3D Room Customizer
-Web-based 3D visualization to customize room layouts, materials, colors and objects in real time.
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-
-</td>
-</tr>
-</table>
-
-<!-- ================= STATS ================= -->
-<h2>📊 GitHub Stats</h2>
-
-<div align="center">
-
-<sub>🔒 Most of my day-to-day work is in private company repositories on <b>GitLab</b> and <b>GitHub</b>, so the stats below only show a small part of it.<br/>More projects: <a href="https://fauzyy.my.id"><b>fauzyy.my.id</b></a></sub>
-<br/><br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zvsaan&theme=github_dark" />
-<img width="49%" src="https://streak-stats.demolab.com?user=zvsaan&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zvsaan&theme=github_dark" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=zvsaan&theme=github_dark&utcOffset=7" />
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zvsaan&theme=github_dark" />
-
-</div>
-
-<!-- ================= SNAKE ================= -->
-<h2>🐍 Contribution Snake</h2>
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zvsaan/zvsaan/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zvsaan/zvsaan/output/github-snake.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/zvsaan/zvsaan/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/zvsaan/zvsaan/output/github-snake-dark.svg" width="100%" />
 </picture>
-</div>
 
-<!-- ================= FOOTER ================= -->
-<div align="center">
+<p align="center"><sub>Most of my day-to-day work lives in private company repos, so these numbers only show part of it.</sub></p>
 
-### 🤝 Let's build something impactful together
+<br/>
 
-Open to collaboration on **web, mobile, enterprise, and mapping** projects.
+<a name="contact"></a>
+<a href="mailto:sntrfauzi123@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Let's build something. Open to remote and hybrid work." /></a>
 
-<a href="https://fauzyy.my.id"><img src="https://img.shields.io/badge/Visit_my_portfolio-fauzyy.my.id-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" />
+<p align="center">
+  <a href="mailto:sntrfauzi123@gmail.com"><img src="https://img.shields.io/badge/email-sntrfauzi123%40gmail.com-f472b6?style=for-the-badge&labelColor=0f1218" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/fauzyihsananshory/"><img src="https://img.shields.io/badge/linkedin-fauzyihsananshory-a78bfa?style=for-the-badge&labelColor=0f1218" alt="LinkedIn" /></a>
+  <a href="https://fauzyy.my.id"><img src="https://img.shields.io/badge/web-fauzyy.my.id-22d3ee?style=for-the-badge&labelColor=0f1218" alt="Portfolio" /></a>
+</p>

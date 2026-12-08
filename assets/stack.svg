@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Tech stack: frontend: JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap, Three.js, HTML &amp; CSS; backend: Laravel, PHP, Node.js, Express, Golang, CodeIgniter, REST API, Prisma; data &amp; mobile: PostgreSQL, MySQL, PostGIS, Redis, Flutter, Dart, Android; iot · 3d · ops: ESP32, Arduino, C++, Unity, Blender, Docker, Git, Linux, Nginx, Cloudflare, Figma.">
+<title>Tech stack: frontend: JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap, Three.js, HTML &amp; CSS; backend: Laravel, PHP, Node.js, Express, Golang, CodeIgniter, REST API, Prisma; data &amp; mobile: PostgreSQL, MySQL, PostGIS, Redis, Flutter, Dart, Android; iot · 3d · ops: ESP32, Arduino, C++, Unity, Blender, Docker, Git, Linux, Nginx, Cloudflare, Figma.</title>
+<defs>
+<style>@font-face{font-family:"JetBrains Mono";font-weight:400;src:url(data:font/woff2;base64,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) format("woff2")}
+.m4{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:400}
+@font-face{font-family:"JetBrains Mono";font-weight:700;src:url(data:font/woff2;base64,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) format("woff2")}
+.m7{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:700}</style>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1a2030" stroke-width="1"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+<filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="potong"><rect width="1200" height="390" rx="20"/></clipPath>
+<linearGradient id="pudar" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".08" stop-color="#fff"/><stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="tepi"><rect x="196" y="0" width="980" height="390" fill="url(#pudar)"/></mask>
+</defs>
+<rect width="1200" height="390" rx="20" fill="#0a0c10"/>
+<g clip-path="url(#potong)">
+<rect width="1200" height="390" fill="url(#grid)" opacity=".7"/>
+<circle cx="600" cy="195" r="163.79999999999998" fill="#a78bfa" opacity=".22" filter="url(#blur)">
+<animate attributeName="cx" values="600;660;600" dur="9s" repeatCount="indefinite"/></circle>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="388.5" rx="19.5" fill="none" stroke="#232a37" stroke-width="1.5"/>
+<text class="m4" x="32" y="52" font-size="16" fill="#f472b6" xml:space="preserve">$ </text><text class="m4" x="51.2" y="52" font-size="16" fill="#e6edf3" xml:space="preserve">npm ls </text><text class="m4" x="118.4" y="52" font-size="16" fill="#8b95a7" xml:space="preserve">--depth=0 </text><text class="m4" x="214.4" y="52" font-size="16" fill="#5b6475" xml:space="preserve"># tools i ship with</text>
+<text class="m4" x="1168" y="52" font-size="13" fill="#4ade80" text-anchor="end">34 packages · 0 vulnerabilities</text>
+<rect x="24" y="92" width="1152" height="52" rx="12" fill="#0f1218" stroke="#232a37"/>
+<text class="m7" x="44" y="124" font-size="14" fill="#22d3ee" xml:space="preserve">▸ </text><text class="m7" x="60.8" y="124" font-size="14" fill="#e6edf3" xml:space="preserve">frontend</text>
+<g mask="url(#tepi)"><g transform="translate(206 0)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;-964.4000000000001 0" dur="25.38s" repeatCount="indefinite"/>
+<rect x="0" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="14" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="24" y="123.04" font-size="14" fill="#e6edf3">JavaScript</text>
+<rect x="130" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="144" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="154" y="123.04" font-size="14" fill="#e6edf3">TypeScript</text>
+<rect x="260" y="104" width="76" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="274" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="284" y="123.04" font-size="14" fill="#e6edf3">React</text>
+<rect x="348" y="104" width="92.8" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="362" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="372" y="123.04" font-size="14" fill="#e6edf3">Next.js</text>
+<rect x="452.8" y="104" width="134.8" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="466.8" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="476.8" y="123.04" font-size="14" fill="#e6edf3">Tailwind CSS</text>
+<rect x="599.6" y="104" width="109.6" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="613.6" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="623.6" y="123.04" font-size="14" fill="#e6edf3">Bootstrap</text>
+<rect x="721.2" y="104" width="101.2" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="735.2" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="745.2" y="123.04" font-size="14" fill="#e6edf3">Three.js</text>
+<rect x="834.4" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="848.4" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="858.4" y="123.04" font-size="14" fill="#e6edf3">HTML &amp; CSS</text>
+<rect x="964.4" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="978.4" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="988.4" y="123.04" font-size="14" fill="#e6edf3">JavaScript</text>
+<rect x="1094.4" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="1108.4" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="1118.4" y="123.04" font-size="14" fill="#e6edf3">TypeScript</text>
+<rect x="1224.4" y="104" width="76" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="1238.4" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="1248.4" y="123.04" font-size="14" fill="#e6edf3">React</text>
+<rect x="1312.4" y="104" width="92.8" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="1326.4" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="1336.4" y="123.04" font-size="14" fill="#e6edf3">Next.js</text>
+<rect x="1417.2" y="104" width="134.8" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="1431.2" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="1441.2" y="123.04" font-size="14" fill="#e6edf3">Tailwind CSS</text>
+<rect x="1564" y="104" width="109.6" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="1578" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="1588" y="123.04" font-size="14" fill="#e6edf3">Bootstrap</text>
+<rect x="1685.6" y="104" width="101.2" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="1699.6" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="1709.6" y="123.04" font-size="14" fill="#e6edf3">Three.js</text>
+<rect x="1798.8" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="1812.8" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="1822.8" y="123.04" font-size="14" fill="#e6edf3">HTML &amp; CSS</text>
+<rect x="1928.8" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="1942.8" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="1952.8" y="123.04" font-size="14" fill="#e6edf3">JavaScript</text>
+<rect x="2058.8" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="2072.8" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="2082.8" y="123.04" font-size="14" fill="#e6edf3">TypeScript</text>
+<rect x="2188.8" y="104" width="76" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="2202.8" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="2212.8" y="123.04" font-size="14" fill="#e6edf3">React</text>
+<rect x="2276.8" y="104" width="92.8" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="2290.8" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="2300.8" y="123.04" font-size="14" fill="#e6edf3">Next.js</text>
+<rect x="2381.6" y="104" width="134.8" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="2395.6" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="2405.6" y="123.04" font-size="14" fill="#e6edf3">Tailwind CSS</text>
+<rect x="2528.4" y="104" width="109.6" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="2542.4" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="2552.4" y="123.04" font-size="14" fill="#e6edf3">Bootstrap</text>
+<rect x="2650" y="104" width="101.2" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="2664" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="2674" y="123.04" font-size="14" fill="#e6edf3">Three.js</text>
+<rect x="2763.2" y="104" width="118" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity=".55"/>
+<circle cx="2777.2" cy="118" r="4" fill="#22d3ee"/>
+<text class="m4" x="2787.2" y="123.04" font-size="14" fill="#e6edf3">HTML &amp; CSS</text></g></g></g>
+<rect x="24" y="158" width="1152" height="52" rx="12" fill="#0f1218" stroke="#232a37"/>
+<text class="m7" x="44" y="190" font-size="14" fill="#a78bfa" xml:space="preserve">▸ </text><text class="m7" x="60.8" y="190" font-size="14" fill="#e6edf3" xml:space="preserve">backend</text>
+<g mask="url(#tepi)"><g transform="translate(206 0)"><g>
+<animateTransform attributeName="transform" type="translate" values="-830 0;0 0" dur="21.84s" repeatCount="indefinite"/>
+<rect x="0" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="14" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="24" y="189.04" font-size="14" fill="#e6edf3">Laravel</text>
+<rect x="104.8" y="170" width="59.2" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="118.8" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="128.8" y="189.04" font-size="14" fill="#e6edf3">PHP</text>
+<rect x="176" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="190" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="200" y="189.04" font-size="14" fill="#e6edf3">Node.js</text>
+<rect x="280.8" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="294.8" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="304.8" y="189.04" font-size="14" fill="#e6edf3">Express</text>
+<rect x="385.6" y="170" width="84.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="399.6" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="409.6" y="189.04" font-size="14" fill="#e6edf3">Golang</text>
+<rect x="482" y="170" width="126.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="496" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="506" y="189.04" font-size="14" fill="#e6edf3">CodeIgniter</text>
+<rect x="620.4" y="170" width="101.2" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="634.4" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="644.4" y="189.04" font-size="14" fill="#e6edf3">REST API</text>
+<rect x="733.6" y="170" width="84.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="747.6" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="757.6" y="189.04" font-size="14" fill="#e6edf3">Prisma</text>
+<rect x="830" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="844" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="854" y="189.04" font-size="14" fill="#e6edf3">Laravel</text>
+<rect x="934.8" y="170" width="59.2" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="948.8" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="958.8" y="189.04" font-size="14" fill="#e6edf3">PHP</text>
+<rect x="1006" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1020" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1030" y="189.04" font-size="14" fill="#e6edf3">Node.js</text>
+<rect x="1110.8" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1124.8" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1134.8" y="189.04" font-size="14" fill="#e6edf3">Express</text>
+<rect x="1215.6" y="170" width="84.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1229.6" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1239.6" y="189.04" font-size="14" fill="#e6edf3">Golang</text>
+<rect x="1312" y="170" width="126.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1326" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1336" y="189.04" font-size="14" fill="#e6edf3">CodeIgniter</text>
+<rect x="1450.4" y="170" width="101.2" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1464.4" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1474.4" y="189.04" font-size="14" fill="#e6edf3">REST API</text>
+<rect x="1563.6" y="170" width="84.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1577.6" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1587.6" y="189.04" font-size="14" fill="#e6edf3">Prisma</text>
+<rect x="1660" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1674" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1684" y="189.04" font-size="14" fill="#e6edf3">Laravel</text>
+<rect x="1764.8" y="170" width="59.2" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1778.8" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1788.8" y="189.04" font-size="14" fill="#e6edf3">PHP</text>
+<rect x="1836" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1850" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1860" y="189.04" font-size="14" fill="#e6edf3">Node.js</text>
+<rect x="1940.8" y="170" width="92.8" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="1954.8" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="1964.8" y="189.04" font-size="14" fill="#e6edf3">Express</text>
+<rect x="2045.6" y="170" width="84.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="2059.6" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="2069.6" y="189.04" font-size="14" fill="#e6edf3">Golang</text>
+<rect x="2142" y="170" width="126.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="2156" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="2166" y="189.04" font-size="14" fill="#e6edf3">CodeIgniter</text>
+<rect x="2280.4" y="170" width="101.2" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="2294.4" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="2304.4" y="189.04" font-size="14" fill="#e6edf3">REST API</text>
+<rect x="2393.6" y="170" width="84.4" height="28" rx="14" fill="#a78bfa" fill-opacity="0.1" stroke="#a78bfa" stroke-opacity=".55"/>
+<circle cx="2407.6" cy="184" r="4" fill="#a78bfa"/>
+<text class="m4" x="2417.6" y="189.04" font-size="14" fill="#e6edf3">Prisma</text></g></g></g>
+<rect x="24" y="224" width="1152" height="52" rx="12" fill="#0f1218" stroke="#232a37"/>
+<text class="m7" x="44" y="256" font-size="14" fill="#4ade80" xml:space="preserve">▸ </text><text class="m7" x="60.8" y="256" font-size="14" fill="#e6edf3" xml:space="preserve">data &amp; mobile</text>
+<g mask="url(#tepi)"><g transform="translate(206 0)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;-700 0" dur="18.42s" repeatCount="indefinite"/>
+<rect x="0" y="236" width="118" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="14" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="24" y="255.04" font-size="14" fill="#e6edf3">PostgreSQL</text>
+<rect x="130" y="236" width="76" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="144" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="154" y="255.04" font-size="14" fill="#e6edf3">MySQL</text>
+<rect x="218" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="232" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="242" y="255.04" font-size="14" fill="#e6edf3">PostGIS</text>
+<rect x="322.8" y="236" width="76" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="336.8" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="346.8" y="255.04" font-size="14" fill="#e6edf3">Redis</text>
+<rect x="410.8" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="424.8" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="434.8" y="255.04" font-size="14" fill="#e6edf3">Flutter</text>
+<rect x="515.6" y="236" width="67.6" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="529.6" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="539.6" y="255.04" font-size="14" fill="#e6edf3">Dart</text>
+<rect x="595.2" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="609.2" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="619.2" y="255.04" font-size="14" fill="#e6edf3">Android</text>
+<rect x="700" y="236" width="118" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="714" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="724" y="255.04" font-size="14" fill="#e6edf3">PostgreSQL</text>
+<rect x="830" y="236" width="76" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="844" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="854" y="255.04" font-size="14" fill="#e6edf3">MySQL</text>
+<rect x="918" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="932" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="942" y="255.04" font-size="14" fill="#e6edf3">PostGIS</text>
+<rect x="1022.8" y="236" width="76" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1036.8" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1046.8" y="255.04" font-size="14" fill="#e6edf3">Redis</text>
+<rect x="1110.8" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1124.8" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1134.8" y="255.04" font-size="14" fill="#e6edf3">Flutter</text>
+<rect x="1215.6" y="236" width="67.6" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1229.6" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1239.6" y="255.04" font-size="14" fill="#e6edf3">Dart</text>
+<rect x="1295.2" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1309.2" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1319.2" y="255.04" font-size="14" fill="#e6edf3">Android</text>
+<rect x="1400" y="236" width="118" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1414" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1424" y="255.04" font-size="14" fill="#e6edf3">PostgreSQL</text>
+<rect x="1530" y="236" width="76" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1544" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1554" y="255.04" font-size="14" fill="#e6edf3">MySQL</text>
+<rect x="1618" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1632" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1642" y="255.04" font-size="14" fill="#e6edf3">PostGIS</text>
+<rect x="1722.8" y="236" width="76" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1736.8" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1746.8" y="255.04" font-size="14" fill="#e6edf3">Redis</text>
+<rect x="1810.8" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1824.8" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1834.8" y="255.04" font-size="14" fill="#e6edf3">Flutter</text>
+<rect x="1915.6" y="236" width="67.6" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="1929.6" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="1939.6" y="255.04" font-size="14" fill="#e6edf3">Dart</text>
+<rect x="1995.2" y="236" width="92.8" height="28" rx="14" fill="#4ade80" fill-opacity="0.1" stroke="#4ade80" stroke-opacity=".55"/>
+<circle cx="2009.2" cy="250" r="4" fill="#4ade80"/>
+<text class="m4" x="2019.2" y="255.04" font-size="14" fill="#e6edf3">Android</text></g></g></g>
+<rect x="24" y="290" width="1152" height="52" rx="12" fill="#0f1218" stroke="#232a37"/>
+<text class="m7" x="44" y="322" font-size="14" fill="#fb923c" xml:space="preserve">▸ </text><text class="m7" x="60.8" y="322" font-size="14" fill="#e6edf3" xml:space="preserve">iot · 3d · ops</text>
+<g mask="url(#tepi)"><g transform="translate(206 0)"><g>
+<animateTransform attributeName="transform" type="translate" values="-1018.4000000000001 0;0 0" dur="26.8s" repeatCount="indefinite"/>
+<rect x="0" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="14" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="24" y="321.04" font-size="14" fill="#e6edf3">ESP32</text>
+<rect x="88" y="302" width="92.8" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="102" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="112" y="321.04" font-size="14" fill="#e6edf3">Arduino</text>
+<rect x="192.8" y="302" width="59.2" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="206.8" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="216.8" y="321.04" font-size="14" fill="#e6edf3">C++</text>
+<rect x="264" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="278" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="288" y="321.04" font-size="14" fill="#e6edf3">Unity</text>
+<rect x="352" y="302" width="92.8" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="366" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="376" y="321.04" font-size="14" fill="#e6edf3">Blender</text>
+<rect x="456.8" y="302" width="84.4" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="470.8" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="480.8" y="321.04" font-size="14" fill="#e6edf3">Docker</text>
+<rect x="553.2" y="302" width="59.2" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="567.2" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="577.2" y="321.04" font-size="14" fill="#e6edf3">Git</text>
+<rect x="624.4" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="638.4" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="648.4" y="321.04" font-size="14" fill="#e6edf3">Linux</text>
+<rect x="712.4" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="726.4" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="736.4" y="321.04" font-size="14" fill="#e6edf3">Nginx</text>
+<rect x="800.4" y="302" width="118" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="814.4" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="824.4" y="321.04" font-size="14" fill="#e6edf3">Cloudflare</text>
+<rect x="930.4" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="944.4" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="954.4" y="321.04" font-size="14" fill="#e6edf3">Figma</text>
+<rect x="1018.4" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1032.4" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1042.4" y="321.04" font-size="14" fill="#e6edf3">ESP32</text>
+<rect x="1106.4" y="302" width="92.8" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1120.4" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1130.4" y="321.04" font-size="14" fill="#e6edf3">Arduino</text>
+<rect x="1211.2" y="302" width="59.2" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1225.2" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1235.2" y="321.04" font-size="14" fill="#e6edf3">C++</text>
+<rect x="1282.4" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1296.4" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1306.4" y="321.04" font-size="14" fill="#e6edf3">Unity</text>
+<rect x="1370.4" y="302" width="92.8" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1384.4" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1394.4" y="321.04" font-size="14" fill="#e6edf3">Blender</text>
+<rect x="1475.2" y="302" width="84.4" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1489.2" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1499.2" y="321.04" font-size="14" fill="#e6edf3">Docker</text>
+<rect x="1571.6" y="302" width="59.2" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1585.6" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1595.6" y="321.04" font-size="14" fill="#e6edf3">Git</text>
+<rect x="1642.8" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1656.8" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1666.8" y="321.04" font-size="14" fill="#e6edf3">Linux</text>
+<rect x="1730.8" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1744.8" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1754.8" y="321.04" font-size="14" fill="#e6edf3">Nginx</text>
+<rect x="1818.8" y="302" width="118" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1832.8" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1842.8" y="321.04" font-size="14" fill="#e6edf3">Cloudflare</text>
+<rect x="1948.8" y="302" width="76" height="28" rx="14" fill="#fb923c" fill-opacity="0.1" stroke="#fb923c" stroke-opacity=".55"/>
+<circle cx="1962.8" cy="316" r="4" fill="#fb923c"/>
+<text class="m4" x="1972.8" y="321.04" font-size="14" fill="#e6edf3">Figma</text></g></g></g>
+</svg>
